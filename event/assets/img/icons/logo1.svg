@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #1c7fda;
+      }
+
+      .cls-2 {
+        stroke: #1c7fda;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <line class="cls-2" x1="591.07" y1="526.03" x2="763.54" y2="655.94"/>
+  <line class="cls-2" x1="360.26" y1="619.85" x2="506.71" y2="626.94"/>
+  <line class="cls-2" x1="341.5" y1="572.23" x2="481.32" y2="528.11"/>
+  <line class="cls-2" x1="360.26" y1="476.61" x2="446.71" y2="480.83"/>
+  <line class="cls-2" x1="298.22" y1="394.05" x2="384.77" y2="393.17"/>
+  <line class="cls-2" x1="438.5" y1="382.05" x2="491.54" y2="450.46"/>
+  <line class="cls-2" x1="614.06" y1="374.99" x2="560.35" y2="447.12"/>
+  <line class="cls-2" x1="790.45" y1="366.39" x2="833.16" y2="445.53"/>
+  <line class="cls-2" x1="266.28" y1="406.55" x2="310.72" y2="480.83"/>
+  <line class="cls-2" x1="615.28" y1="489.7" x2="684.83" y2="489.15"/>
+  <ellipse class="cls-1" cx="531.98" cy="491.47" rx="47.98" ry="96.29" transform="translate(23.74 1007.44) rotate(-88.17)"/>
+  <ellipse class="cls-1" cx="206.87" cy="641.8" rx="162.32" ry="85.93" transform="translate(-166.99 80.61) rotate(-15.81)"/>
+  <ellipse class="cls-1" cx="297.99" cy="479.06" rx="64.58" ry="29.67" transform="translate(-13.05 8.37) rotate(-1.57)"/>
+  <ellipse class="cls-1" cx="260.55" cy="400.22" rx="54.63" ry="20.34" transform="translate(-31.71 22.54) rotate(-4.67)"/>
+  <ellipse class="cls-1" cx="427.68" cy="385.61" rx="54.63" ry="20.34" transform="translate(-29.97 36.09) rotate(-4.67)"/>
+  <ellipse class="cls-1" cx="623.37" cy="369.31" rx="10.99" ry="29.61" transform="translate(161.89 927.89) rotate(-81.08)"/>
+  <ellipse class="cls-1" cx="785.19" cy="368.3" rx="20.34" ry="54.63" transform="translate(354.19 1120.9) rotate(-85.33)"/>
+  <line class="cls-2" x1="799.94" y1="468.16" x2="758.87" y2="484.4"/>
+  <ellipse class="cls-1" cx="822.63" cy="447.58" rx="28.29" ry="76.07" transform="translate(236.3 1177.84) rotate(-79.79)"/>
+  <line class="cls-2" x1="773.81" y1="509.42" x2="877.4" y2="544.69"/>
+  <ellipse class="cls-1" cx="731.75" cy="492.97" rx="20.92" ry="56.67" transform="translate(116.87 1125.73) rotate(-79.79)"/>
+  <ellipse class="cls-1" cx="949.66" cy="577.4" rx="36.53" ry="85.5" transform="translate(85.22 1275.97) rotate(-70.24)"/>
+  <line class="cls-2" x1="614.21" y1="651.96" x2="752.84" y2="662.16"/>
+  <ellipse class="cls-1" cx="834.78" cy="710.6" rx="59.68" ry="106.83" transform="translate(-126.21 1238.16) rotate(-69.17)"/>
+  <ellipse class="cls-1" cx="554.12" cy="642.09" rx="40.93" ry="69.11" transform="translate(-132.09 1140.54) rotate(-85.2)"/>
+</svg>
